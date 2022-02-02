@@ -1,10 +1,10 @@
-# AMiner Remote Control
+# NAME
 
-aminerremotecontrol - AMiner interface for remote command injection
+aminerremotecontrol - lightweight tool for log checking, log analysis
 
 # SYNOPSIS
 
-**aminerremotecontrol** \[**\[--exec** *command* **\] | \[--exec-file** *file* **\]**\] **\[OPTIONS\]...**
+**aminerremotecontrol** \[**\[--exec ** *command* **\] | \[--exec-file** *file* **\]**\] **\[OPTIONS\]...**
 
 # DESCRIPTION
 
@@ -45,7 +45,7 @@ the changed value by printing it again:**
 with long options starting with two dashes (-). A summary of options is
 included below. For a complete description, see the **info**(1) files.
 
-**--control-socket, -c ** *socket*
+**--control-socket, -c** *socket*
 
 > Specify the Unix domain remote control socket path, otherwise
 > /var/run/aminer-remote.socket is used. The socket is opened by aminer
@@ -370,7 +370,7 @@ included below. For a complete description, see the **info**(1) files.
 > "change\_config\_property(analysis\_context,'MailAlerting.MaxEventsPerMessage',1000)"
 > 
 > Define how many events should be included in one alert mail at most.
-> This defaults to 1000.
+> This defaults to ''.000.
 
 *LogPrefix*
 
@@ -394,7 +394,7 @@ included below. For a complete description, see the **info**(1) files.
 > 
 > This property limits the maximal possible RAM in MB which the aminer
 > process can use. Be careful at choosing the value, as a shortage of
-> memory causes a MemoryError. This defaults to -1, which means that
+> memory causes a MemoryError. This defaults to ''.1, which means that
 > there is no limit.
 
 *Core.PersistencePeriod*
@@ -466,7 +466,7 @@ the software trunk, report via at
 
 # COPYRIGHT
 
-
+  
 Copyright © 2016 Markus Wurzenberger  
 
 This manual page was written for the Debian system (and may be used by
