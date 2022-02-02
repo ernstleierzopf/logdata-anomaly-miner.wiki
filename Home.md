@@ -4,7 +4,8 @@ aminerremotecontrol - lightweight tool for log checking, log analysis
 
 # SYNOPSIS
 
-**aminerremotecontrol** \[**\[--exec ** *command* **\] | \[--exec-file** *file* **\]**\] **\[OPTIONS\]...**
+**aminerremotecontrol** \[**\[--exec** *command* **\] | \[--exec-file**
+*file* **\]**\] **\[OPTIONS\]...**
 
 # DESCRIPTION
 
