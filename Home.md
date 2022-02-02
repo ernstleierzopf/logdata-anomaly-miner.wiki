@@ -56,7 +56,7 @@ included below. For a complete description, see the **info**(1) files.
 > file system permissions (DAC) of the socket, so make sure not to widen
 > the access on error.
 
-**--exec, -e ** *command*
+**--exec, -e** *command*
 
 > For each --exec option, the next argument is sent in a separate remote
 > execution request using additional execution data (see --data). The
@@ -66,13 +66,13 @@ included below. For a complete description, see the **info**(1) files.
 > remoteControlResponse within the executed command, the object is
 > serialized using json and sent back in the response.
 
-**--exec-file, -f ** *file*
+**--exec-file, -f** *file*
 
 > For each --exec-file option, the named file is loaded and content
 > submitted in the very same way as if --exec parameter with content as
 > string would have been used.
 
-**--data, -d ** *data*
+**--data, -d** *data*
 
 > This parameter defines a json string defining Python objects, that
 > will be sent with all subsequent --exec operations until changed again
