@@ -106,7 +106,7 @@ included below. For a complete description, see the **info**(1) files.
 > changes failed.
 > 
 > Read more about which properties can be changed in the **Valid
-> Property Names **section.
+> Property Names** section.
 
 
 **change\_attribute\_of\_registered\_analysis\_component(analysis\_context,'component\_name','attribute',value)**
@@ -114,7 +114,7 @@ included below. For a complete description, see the **info**(1) files.
 
 > This method allows you to change attributes from components of the
 > AminerConfig at runtime. For every attribute to be changed this method
-> must be used. The method prints "*component\_name.attribute * changed
+> must be used. The method prints "*component\_name.attribute* changed
 > to *value* successfully. " if the changes were successful and an
 > individual message if the changes failed. The type of the new *value*
 > must be the same like the old value of the *component\_name.attribute*
