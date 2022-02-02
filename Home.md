@@ -4,7 +4,7 @@ aminerremotecontrol - AMiner interface for remote command injection
 
 # SYNOPSIS
 
-**aminerremotecontrol** \[**\[--exec ** *command* **\] | \[--exec-file** *file* **\]**\] **\[OPTIONS\]...**
+**aminerremotecontrol** \[** \[--exec ** *command* **\] | \[--exec-file** *file* **\]**\] **\[OPTIONS\]...**
 
 # DESCRIPTION
 
